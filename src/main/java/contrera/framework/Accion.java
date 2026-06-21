@@ -1,4 +1,9 @@
 package contrera.framework;
 
-public class Accion {
+public interface Accion {
+    void ejecutar();
+
+    String nombreItemMenu();
+
+    String descripcionItemMenu();
 }
